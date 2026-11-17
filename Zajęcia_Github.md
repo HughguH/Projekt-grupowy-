@@ -449,9 +449,9 @@ Odpowiedzcie wspólnie na poniższe pytania.
 
 Zespół sprawdza, czy wykonał wszystkie wymagane czynności.
 
-- [ ] Utworzyliśmy repozytorium na GitHubie.
-- [ ] Dodaliśmy wszystkich pozostałych członków zespołu (jedną osobę w zespole 2-osobowym lub dwie osoby w 3-osobowym).
-- [ ] Wszyscy członkowie mają dostęp do repozytorium.
+- [X] Utworzyliśmy repozytorium na GitHubie.
+- [X] Dodaliśmy wszystkich pozostałych członków zespołu (jedną osobę w zespole 2-osobowym lub dwie osoby w 3-osobowym).
+- [X] Wszyscy członkowie mają dostęp do repozytorium.
 - [ ] Uzupełniliśmy plik README.md.
 - [ ] Utworzyliśmy po jednej niezależnej gałęzi roboczej dla każdego członka zespołu.
 - [ ] Każdy członek zespołu wykonał przynajmniej jeden commit.
