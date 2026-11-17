@@ -467,7 +467,7 @@ Zespół sprawdza, czy wykonał wszystkie wymagane czynności.
 
 **Czy wszystkie zadania zostały wykonane?**
 
-TAK / NIE
+NIE
 
 ---
 
