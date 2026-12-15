@@ -7,5 +7,6 @@ data class Product(
     val protein: Double,
     val fat: Double,
     val carbohydrates: Double,
-    val baseUnit: String = "100g"
+    val baseUnit: String = "100g",
+    val id: Long = 0
 )
